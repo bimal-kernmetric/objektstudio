@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 132" role="img" aria-labelledby="title">
+  <title id="title">Objekt Studio — Stacked White Logo</title>
+  <defs><style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;display=swap'); .primary{font-family:Inter,'Helvetica Neue',sans-serif;font-weight:700;letter-spacing:.1em;fill:#fff}.secondary{font-family:Inter,'Helvetica Neue',sans-serif;font-weight:400;letter-spacing:.45em;fill:#fff}</style></defs>
+  <g transform="translate(0 0)">
+    <g transform="scale(1.5) translate(65 0)"><path d="M20 0A20 20 0 1 1 20 40A20 20 0 1 1 20 0ZM12 12H28V28H12Z" fill="#fff" fill-rule="evenodd"/></g>
+    <text x="118" y="100" class="primary" font-size="36" text-anchor="middle">OBJEKT</text>
+    <text x="118" y="122" class="secondary" font-size="12" text-anchor="middle">STUDIO</text>
+  </g>
+</svg>
